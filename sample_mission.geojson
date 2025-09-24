@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Sample Autonomous Vehicle Mission",
+    "description": "Example mission file for autonomous vehicle testing",
+    "coordinate_system": "WGS84",
+    "created": "2025-01-15"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "datum",
+        "description": "Reference point - Coordinate system origin",
+        "local_x": 0.0,
+        "local_y": 0.0,
+        "heading": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4194, 37.7749]
+      }
+    },
+    {
+      "type": "Feature", 
+      "properties": {
+        "name": "start",
+        "description": "Vehicle starting position",
+        "local_x": 0.0,
+        "local_y": 0.0,
+        "heading": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4194, 37.7749]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "mission_1", 
+        "description": "First checkpoint - Data collection point",
+        "local_x": 25.5,
+        "local_y": 15.2,
+        "heading": 90.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4192, 37.7750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "mission_2",
+        "description": "Second checkpoint - Camera position",
+        "local_x": 45.8,
+        "local_y": 32.1,
+        "heading": 180.0
+      },
+      "geometry": {
+        "type": "Point", 
+        "coordinates": [-122.4190, 37.7752]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "mission_3",
+        "description": "Third checkpoint - Sensor calibration",
+        "local_x": 18.3,
+        "local_y": 48.7,
+        "heading": 270.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4193, 37.7753]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "park_entry",
+        "description": "Final parking position",
+        "local_x": -5.2,
+        "local_y": 12.8,
+        "heading": 225.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.4195, 37.7750]
+      }
+    }
+  ]
+}

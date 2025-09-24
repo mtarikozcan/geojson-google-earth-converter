@@ -1,0 +1,21 @@
+
+📊 GÖREV DOSYASI ANALİZ RAPORU
+==================================================
+📄 Dosya: pist_gorev.geojson
+📍 Toplam Nokta: 5
+🎯 Görev Sayısı: 2
+📏 Toplam Mesafe: 64.95 metre
+
+📐 MESAFE ANALİZİ:
+------------------------------
+start → gorev_1      :  22.93m
+gorev_1 → gorev_2    :  22.91m
+gorev_2 → park_giris :  19.11m
+datum → start        :   0.00m
+
+🧭 HEADING ANALİZİ:
+------------------------------
+start           :  225.0° (Batı)
+gorev_1         :  226.0° (Batı)
+gorev_2         :   46.0° (Doğu)
+park_giris      :   45.0° (Doğu)

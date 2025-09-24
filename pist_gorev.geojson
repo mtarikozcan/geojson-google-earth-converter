@@ -1,0 +1,671 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Pist Gerçek Map - Alan Bazlı",
+    "description": "Pin'ler arası alanlar - araç hareket edebileceği bölgeler",
+    "coordinate_system": "WGS84",
+    "created": "2025-01-30"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "top_segment_1",
+        "zone_type": "driving_lane",
+        "direction": "bidirectional",
+        "speed_limit": 40,
+        "description": "Üst kenar 1. segment: a1-a2-ab3-ab4"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50894351761956, 40.79031543915044],
+          [29.50898957307001, 40.79027398249147],
+          [29.50892552458382, 40.79023103944009],
+          [29.50888040267135, 40.79027065676473],
+          [29.50894351761956, 40.79031543915044]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "top_segment_2",
+        "zone_type": "driving_lane",
+        "direction": "bidirectional",
+        "speed_limit": 40,
+        "description": "Üst kenar 2. segment: ab4-ab3-bc5-bc6"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50888040267135, 40.79027065676473],
+          [29.50892552458382, 40.79023103944009],
+          [29.5087863285398, 40.7901385975371],
+          [29.50874114452448, 40.79017647076093],
+          [29.50888040267135, 40.79027065676473]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "top_segment_3",
+        "zone_type": "driving_lane",
+        "direction": "bidirectional",
+        "speed_limit": 40,
+        "description": "Üst kenar 3. segment: bc6-bc5-cd7-cd8"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50874114452448, 40.79017647076093],
+          [29.5087863285398, 40.7901385975371],
+          [29.5087359917899, 40.79010200367049],
+          [29.50868976978854, 40.79014410639286],
+          [29.50874114452448, 40.79017647076093]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "top_segment_4",
+        "zone_type": "driving_lane",
+        "direction": "bidirectional",
+        "speed_limit": 40,
+        "description": "Üst kenar 4. segment: cd8-cd7-de9-de10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50868976978854, 40.79014410639286],
+          [29.5087359917899, 40.79010200367049],
+          [29.50860372836093, 40.7900132917898],
+          [29.50855833333333, 40.79005277777777],
+          [29.50868976978854, 40.79014410639286]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_turn_1",
+        "zone_type": "turn_zone",
+        "direction": "left_turn",
+        "speed_limit": 25,
+        "description": "Sol viraj başlangıç: de10-de9-ef11-ef12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50855833333333, 40.79005277777777],
+          [29.50860372836093, 40.7900132917898],
+          [29.50855833333333, 40.78997777777778],
+          [29.50851111111111, 40.79002222222222],
+          [29.50855833333333, 40.79005277777777]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_turn_2",
+        "zone_type": "turn_zone",
+        "direction": "left_turn",
+        "speed_limit": 25,
+        "description": "Sol viraj ana: ef12-ef11-fg13-fg14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50851111111111, 40.79002222222222],
+          [29.50855833333333, 40.78997777777778],
+          [29.50847222222222, 40.789925],
+          [29.50843055555556, 40.78996666666666],
+          [29.50851111111111, 40.79002222222222]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_turn_3",
+        "zone_type": "turn_zone",
+        "direction": "left_turn",
+        "speed_limit": 20,
+        "description": "Sol viraj keskin: fg14-fg13-ff15-gh16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50843055555556, 40.78996666666666],
+          [29.50847222222222, 40.789925],
+          [29.50842602024011, 40.78989322577223],
+          [29.50853333333334, 40.78987222222222],
+          [29.50843055555556, 40.78996666666666]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_edge_1",
+        "zone_type": "driving_lane",
+        "direction": "north_to_south",
+        "speed_limit": 30,
+        "description": "Sol kenar 1: gh16-gh17-hk19-hk18"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50853333333334, 40.78987222222222],
+          [29.50848333333333, 40.78983333333333],
+          [29.50850277777779, 40.78981944444444],
+          [29.50852865178196, 40.789840922217],
+          [29.50853333333334, 40.78987222222222]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_edge_2",
+        "zone_type": "driving_lane",
+        "direction": "north_to_south",
+        "speed_limit": 35,
+        "description": "Sol kenar 2: hk18-hk19-kl21-kl20"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50852865178196, 40.789840922217],
+          [29.50850277777779, 40.78981944444444],
+          [29.50853333333334, 40.78979722222222],
+          [29.50855555555556, 40.78981388888889],
+          [29.50852865178196, 40.789840922217]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "left_edge_3",
+        "zone_type": "driving_lane",
+        "direction": "north_to_south",
+        "speed_limit": 35,
+        "description": "Sol kenar 3: kl20-kl21-lm23-lm22"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50855555555556, 40.78981388888889],
+          [29.50853333333334, 40.78979722222222],
+          [29.50855277777777, 40.789775],
+          [29.50860555555556, 40.78981111111111],
+          [29.50855555555556, 40.78981388888889]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_transition",
+        "zone_type": "driving_lane",
+        "direction": "turn_to_straight",
+        "speed_limit": 40,
+        "description": "Alt kenara geçiş: lm22-lm23-lm25-lm24"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50860555555556, 40.78981111111111],
+          [29.50855277777777, 40.789775],
+          [29.50870970791276, 40.78963874127516],
+          [29.5087612022036, 40.78967402224467],
+          [29.50860555555556, 40.78981111111111]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_1",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east",
+        "speed_limit": 45,
+        "description": "Alt kenar 1: lm24-lm25-mn27-mn26"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.5087612022036, 40.78967402224467],
+          [29.50870970791276, 40.78963874127516],
+          [29.50875475318852, 40.78959915411525],
+          [29.50880663148797, 40.78963660201862],
+          [29.5087612022036, 40.78967402224467]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_2",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east", 
+        "speed_limit": 50,
+        "description": "Alt kenar 2: mn26-mn27-no29-no28"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50880663148797, 40.78963660201862],
+          [29.50875475318852, 40.78959915411525],
+          [29.50884656213848, 40.78952517547931],
+          [29.50889406877029, 40.78956081748896],
+          [29.50880663148797, 40.78963660201862]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_3",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east",
+        "speed_limit": 50,
+        "description": "Alt kenar 3: no28-no29-o30-op31"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50889406877029, 40.78956081748896],
+          [29.50884656213848, 40.78952517547931],
+          [29.50893505611556, 40.78952469675151],
+          [29.5090108191111, 40.78957322675203],
+          [29.50889406877029, 40.78956081748896]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_4",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east",
+        "speed_limit": 50,
+        "description": "Alt kenar 4: op31-op32-pr34-pr33"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.5090108191111, 40.78957322675203],
+          [29.50896884419772, 40.78961142912526],
+          [29.50901959408156, 40.78964583914635],
+          [29.50906630117191, 40.78960662927455],
+          [29.5090108191111, 40.78957322675203]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_5",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east",
+        "speed_limit": 50,
+        "description": "Alt kenar 5: pr33-pr34-rs36-rs35"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50906630117191, 40.78960662927455],
+          [29.50901959408156, 40.78964583914635],
+          [29.50914645792788, 40.7897293656411],
+          [29.50919186011015, 40.78969141971832],
+          [29.50906630117191, 40.78960662927455]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "bottom_segment_6",
+        "zone_type": "driving_lane",
+        "direction": "west_to_east",
+        "speed_limit": 45,
+        "description": "Alt kenar 6: rs35-rs36-st38-st37"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50919186011015, 40.78969141971832],
+          [29.50914645792788, 40.7897293656411],
+          [29.50920398532954, 40.78976622591043],
+          [29.50924865243432, 40.78972598046231],
+          [29.50919186011015, 40.78969141971832]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "right_turn_1",
+        "zone_type": "turn_zone",
+        "direction": "right_turn",
+        "speed_limit": 30,
+        "description": "Sağ viraj 1: st37-st38-ty40-ty39"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50924865243432, 40.78972598046231],
+          [29.50920398532954, 40.78976622591043],
+          [29.50933914523707, 40.78985772280425],
+          [29.50939148592369, 40.78981952227331],
+          [29.50924865243432, 40.78972598046231]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "right_turn_2",
+        "zone_type": "turn_zone",
+        "direction": "right_turn",
+        "speed_limit": 25,
+        "description": "Sağ viraj 2: ty39-ty40-yv42-ty41"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50939148592369, 40.78981952227331],
+          [29.50933914523707, 40.78985772280425],
+          [29.50925391126395, 40.78993519213333],
+          [29.50939243241848, 40.78989146041549],
+          [29.50939148592369, 40.78981952227331]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "right_turn_3",
+        "zone_type": "turn_zone",
+        "direction": "right_turn",
+        "speed_limit": 25,
+        "description": "Sağ viraj 3: ty41-yv42-vz44-yv43"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50939243241848, 40.78989146041549],
+          [29.50925391126395, 40.78993519213333],
+          [29.50920678737464, 40.78997598207127],
+          [29.50930685529847, 40.78997044076201],
+          [29.50939243241848, 40.78989146041549]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "right_turn_4",
+        "zone_type": "turn_zone",
+        "direction": "right_turn",
+        "speed_limit": 30,
+        "description": "Sağ viraj çıkış: yv43-vz44-vz45-zz46"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50930685529847, 40.78997044076201],
+          [29.50920678737464, 40.78997598207127],
+          [29.50925974348777, 40.79001310073971],
+          [29.50911224324431, 40.79005762792096],
+          [29.50930685529847, 40.78997044076201]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "park_access_1",
+        "zone_type": "access_road",
+        "direction": "bidirectional",
+        "speed_limit": 20,
+        "description": "Park giriş 1: zz46-vz45-zz47-azz48"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50911224324431, 40.79005762792096],
+          [29.50925974348777, 40.79001310073971],
+          [29.50916554628112, 40.79009405891404],
+          [29.50907433600952, 40.79009771737715],
+          [29.50911224324431, 40.79005762792096]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "park_access_2",
+        "zone_type": "access_road",
+        "direction": "bidirectional",
+        "speed_limit": 15,
+        "description": "Park giriş 2: zz47-azz48-azz49-aaa50"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50916554628112, 40.79009405891404],
+          [29.50907433600952, 40.79009771737715],
+          [29.50912457418444, 40.79013280976518],
+          [29.50905617154473, 40.79011358680393],
+          [29.50916554628112, 40.79009405891404]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "park_junction",
+        "zone_type": "junction",
+        "direction": "multi_direction",
+        "speed_limit": 15,
+        "description": "Park kavşak: aaa50-azz49-aaa51-aab52"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50905617154473, 40.79011358680393],
+          [29.50912457418444, 40.79013280976518],
+          [29.5091042473879, 40.79014368839764],
+          [29.50900675882026, 40.79015111973882],
+          [29.50905617154473, 40.79011358680393]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "park_main_road",
+        "zone_type": "access_road",
+        "direction": "bidirectional",
+        "speed_limit": 20,
+        "description": "Park ana yol: aaa51-aab52-aab53-aza77"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.5091042473879, 40.79014368839764],
+          [29.50900675882026, 40.79015111973882],
+          [29.50906022807025, 40.79018449825711],
+          [29.50918951801917, 40.79017594561692],
+          [29.5091042473879, 40.79014368839764]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "inner_road_connection_1",
+        "zone_type": "inner_road",
+        "direction": "bidirectional",
+        "speed_limit": 30,
+        "description": "İç yol bağlantı 1: bc5-cd7-abc55-abc54"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.5087863285398, 40.7901385975371],
+          [29.5087359917899, 40.79010200367049],
+          [29.50881667183251, 40.79002276379317],
+          [29.50887196994642, 40.79005977589968],
+          [29.5087863285398, 40.7901385975371]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "inner_road_connection_2",
+        "zone_type": "inner_road",
+        "direction": "bidirectional",
+        "speed_limit": 30,
+        "description": "İç yol bağlantı 2: cd7-de9-aee58-abc55"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.5087359917899, 40.79010200367049],
+          [29.50860372836093, 40.7900132917898],
+          [29.50869097125512, 40.78993964767755],
+          [29.50881667183251, 40.79002276379317],
+          [29.5087359917899, 40.79010200367049]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "inner_road_segment_1",
+        "zone_type": "inner_road",
+        "direction": "bidirectional",
+        "speed_limit": 30,
+        "description": "İç yol segment 1: abc54-abd56-abd57-aee58"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50887196994642, 40.79005977589968],
+          [29.50891503207498, 40.79001961439526],
+          [29.5088599427684, 40.78998273359761],
+          [29.50869097125512, 40.78993964767755],
+          [29.50887196994642, 40.79005977589968]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "inner_road_segment_2",
+        "zone_type": "inner_road",
+        "direction": "bidirectional",
+        "speed_limit": 30,
+        "description": "İç yol segment 2: aee58-abd57-ade61-aee59"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50869097125512, 40.78993964767755],
+          [29.5088599427684, 40.78998273359761],
+          [29.50868333333333, 40.78986388888889],
+          [29.50863611111111, 40.78990555555556],
+          [29.50869097125512, 40.78993964767755]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "roundabout_circle",
+        "zone_type": "roundabout",
+        "direction": "clockwise",
+        "speed_limit": 15,
+        "description": "Rotonda çember: agh66-agh67-agg68-agk69-agk70-akk71-akl72-amm74-amm75-akl76"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [29.50900370899399, 40.78976831571375],
+          [29.50895834938304, 40.78980807278232],
+          [29.5090255220318, 40.78984773193407],
+          [29.50896797511721, 40.78988820178671],
+          [29.50902085296033, 40.78992266541893],
+          [29.50904100553047, 40.78986590355315],
+          [29.50911755354445, 40.78991713293333],
+          [29.50917059910682, 40.7898778509216],
+          [29.50916058231112, 40.78980153952986],
+          [29.50911185742026, 40.78976881629054],
+          [29.50900370899399, 40.78976831571375]
+        ]]
+      }
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "traffic_light_agh67",
+        "zone_type": "traffic_control",
+        "control_type": "traffic_light",
+        "status": "operational",
+        "description": "Trafik ışığı kontrol noktası"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50895834938304, 40.78980807278232]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "roundabout_center_amk73",
+        "zone_type": "navigation_reference",
+        "reference_type": "roundabout_center",
+        "description": "Rotonda merkez referans noktası"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50908920739946, 40.78982454783817]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "parking_spot_pp81",
+        "zone_type": "parking",
+        "parking_type": "standard",
+        "description": "Park yeri 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50916816654025, 40.79038781668664]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "parking_spot_pp82",
+        "zone_type": "parking", 
+        "parking_type": "standard",
+        "description": "Park yeri 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [29.50936099736695, 40.7902198367952]
+      }
+    }
+  ]
+}
+  ]
+}
